@@ -38,7 +38,7 @@
   },
   "devDependencies": {
     "@changesets/changelog-github": "2.0.1",
-    "@changesets/cli": "3.1.0",
+    "@changesets/cli": "3.2.0",
     "@dtsgenerator/replace-namespace": "2.0.1",
     "@lapidist/eslint-config": "1.0.0",
     "@types/node": "26.6.12",
