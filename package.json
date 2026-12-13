@@ -51,7 +51,7 @@
     "markdownlint-cli": "0.50.1",
     "prettier": "3.8.5",
     "rimraf": "6.1.5",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "5.9.3",
     "vite": "8.4.2",
     "vitepress": "1.6.4"
